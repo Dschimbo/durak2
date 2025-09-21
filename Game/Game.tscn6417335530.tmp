@@ -1,0 +1,121 @@
+[gd_scene load_steps=7 format=3 uid="uid://bk0jql3410dm4"]
+
+[ext_resource type="Script" uid="uid://c7gxgrp4b51xg" path="res://Game/game.gd" id="1_hqwdr"]
+[ext_resource type="Texture2D" uid="uid://cjkybathaqa6s" path="res://Assets/durak_tisch_sechseck.png" id="2_37esa"]
+[ext_resource type="Script" uid="uid://cn0woiaw5ccru" path="res://Game/ui_manager.gd" id="2_ghvq8"]
+[ext_resource type="Script" uid="uid://dm8wx5yh05drt" path="res://Game/State Machine/state_machine.gd" id="3_iv3md"]
+[ext_resource type="Script" uid="uid://ockj0mdxy2ks" path="res://Game/State Machine/initState.gd" id="4_37esa"]
+[ext_resource type="Script" uid="uid://dmhqbhtq7jws1" path="res://Game/State Machine/deal_cards.gd" id="5_jxerj"]
+
+[node name="Durak" type="Control"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hqwdr")
+
+[node name="UIManager" type="Node" parent="."]
+script = ExtResource("2_ghvq8")
+
+[node name="Backgorund" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_37esa")
+expand_mode = 2
+stretch_mode = 6
+
+[node name="CardSlots" type="Control" parent="Backgorund"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Player1" type="HBoxContainer" parent="Backgorund/CardSlots"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="StateMachine" type="Node" parent="."]
+script = ExtResource("3_iv3md")
+
+[node name="INIT" type="Node" parent="StateMachine"]
+script = ExtResource("4_37esa")
+
+[node name="Control" type="Control" parent="StateMachine/INIT"]
+visible = false
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StateMachine/INIT/Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -48.5
+offset_right = 75.0
+offset_bottom = 48.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label2" type="Label" parent="StateMachine/INIT/Control/VBoxContainer"]
+layout_mode = 2
+text = "Welcome to Durak!"
+
+[node name="Label3" type="Label" parent="StateMachine/INIT/Control/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="StateMachine/INIT/Control/VBoxContainer"]
+layout_mode = 2
+text = "How many players [2-6]?"
+
+[node name="slider_playercount" type="HSlider" parent="StateMachine/INIT/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 2.0
+max_value = 6.0
+value = 2.0
+rounded = true
+
+[node name="Label4" type="Label" parent="StateMachine/INIT/Control/VBoxContainer"]
+layout_mode = 2
+
+[node name="start_btn" type="Button" parent="StateMachine/INIT/Control/VBoxContainer"]
+layout_mode = 2
+text = "Continue"
+
+[node name="DEAL_CARDS" type="Node" parent="StateMachine"]
+script = ExtResource("5_jxerj")
+
+[node name="START_ROUND" type="Node" parent="StateMachine"]
+
+[node name="ATTACK" type="Node" parent="StateMachine"]
+
+[node name="DEFEND" type="Node" parent="StateMachine"]
+
+[node name="ADDITIONAL_ATTACK" type="Node" parent="StateMachine"]
+
+[node name="RESOLVE_SUCCESS" type="Node" parent="StateMachine"]
+
+[node name="RESOLVE_FAIL" type="Node" parent="StateMachine"]
+
+[node name="REFILL_HANDS" type="Node" parent="StateMachine"]
+
+[node name="END_ROUND" type="Node" parent="StateMachine"]
+
+[node name="GAME_OVER" type="Node" parent="StateMachine"]

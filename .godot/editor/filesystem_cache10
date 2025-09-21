@@ -1,0 +1,23 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1758444754
+icon.svg::CompressedTexture2D/CompressedTexture2D::4699391765826642210::1757499214::1757499226::1::::<><><>0<>0<>2d15855c4a71fd313dcde6cfbd000388<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://Assets/::1757854794
+AllCards.png::CompressedTexture2D/CompressedTexture2D::2712788014747417670::1757769412::1757769415::1::::<><><>0<>0<>eb63eeb153696bd16dad434a489bac07<>res://.godot/imported/AllCards.png-a81bad8190ad55dab333025f1276ed10.ctex::
+durak_tisch_sechseck.jpg::CompressedTexture2D/CompressedTexture2D::7869247835515101534::1757849518::1757849523::1::::<><><>0<>0<>b4ac990f8cac21e2f6022f98e8afb518<>res://.godot/imported/durak_tisch_sechseck.jpg-1502ebd50201b4983055a3bb1c4135b6.ctex::
+durak_tisch_sechseck.png::CompressedTexture2D/CompressedTexture2D::5426643760959353168::1757850187::1757850196::1::::<><><>0<>0<>24f481788f3a0e4f54951a7550a0544a<>res://.godot/imported/durak_tisch_sechseck.png-269d46340ab41ea7ed09f1707c7e6fdf.ctex::
+emptyslot.png::CompressedTexture2D/CompressedTexture2D::1816915212448326232::1757854794::1757854794::1::::<><><>0<>0<>94458c3e2b370ddba7a62e837842e9de<>res://.godot/imported/emptyslot.png-326a258fda614d873590c22c040a388d.ctex::
+karte_rückseite.png::CompressedTexture2D/CompressedTexture2D::1832413422992798473::1757769803::1757769804::1::::<><><>0<>0<>2c86ca7fa463a8fff6b07a9d78a5bc0d<>res://.godot/imported/karte_rückseite.png-cd42ffe02599049a7653e2912a613cbe.ctex::
+::res://Cards/::1757788829
+card.gd::GDScript/GDScript::3121796617908559943::1757773645::0::1::::<>Area2D<><>0<>0<><>::
+Card.tscn::PackedScene/PackedScene::531962462411746524::1757788829::0::1::::<><><>0<>0<><>::uid://bkqhsfscmj41x::::res://Cards/card.gd<>uid://bewdhs6xrg1pa::::res://Assets/AllCards.png<>uid://1dvt1bxjnx18::::res://Assets/karte_rückseite.png
+CardData.gd::GDScript/GDScript::2307966262852595030::1757769901::0::1::::CardData<>Resource<><>0<>0<><>::
+deck.gd::GDScript/GDScript::7751168599303524839::1757773900::0::1::::<>Node<><>0<>0<><>::
+::res://Game/::1757877112
+game.gd::GDScript/GDScript::7032678753313847388::1757793603::0::1::::<>Node<><>0<>0<><>::
+Game.tscn::PackedScene::3140494211927029577::1757877112::0::1::::<><><>0<>0<><>::uid://c7gxgrp4b51xg::::res://Game/game.gd<>uid://cjkybathaqa6s::::res://Assets/durak_tisch_sechseck.png<>uid://cn0woiaw5ccru::::res://Game/ui_manager.gd<>uid://dm8wx5yh05drt::::res://Game/State Machine/state_machine.gd<>uid://ockj0mdxy2ks::::res://Game/State Machine/initState.gd<>uid://05elfjolxlyu::::res://Assets/emptyslot.png<>uid://dmhqbhtq7jws1::::res://Game/State Machine/deal_cards.gd
+ui_manager.gd::GDScript::5738266974714200334::1757852426::0::1::::UIManager<>Node<><>0<>0<><>::
+::res://Game/State Machine/::1757850745
+BaseState.gd::GDScript/GDScript::9180565740373166989::1757791019::0::1::::BaseState<>Node<><>0<>0<><>::
+deal_cards.gd::GDScript::8016952474477122782::1757850732::0::1::::<>BaseState<><>0<>0<><>::
+initState.gd::GDScript::987397140302805090::1757850744::0::1::::<>BaseState<><>0<>0<><>::
+state_machine.gd::GDScript/GDScript::8071031100848789057::1757791073::0::1::::StateMachine<>Node<><>0<>0<><>::
